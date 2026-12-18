@@ -493,3 +493,8 @@ body {
 .prose p {
   overflow-wrap: break-word;
 }
+
+/* Spacing for page headings */
+.page-hero {
+  padding: 75px 0 40px;
+}

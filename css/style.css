@@ -295,3 +295,16 @@ h1 {
   margin-right: auto;
   box-sizing: border-box;
 }
+
+.pilot-disclaimer {
+  margin-top: 2.5rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.65;
+  color: #263b48;
+  max-width: 850px;
+}
+
+.pilot-disclaimer strong {
+  font-weight: 800;
+}

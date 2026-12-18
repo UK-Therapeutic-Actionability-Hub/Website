@@ -287,14 +287,7 @@ h1 {
   opacity: 0.7;
 }
 
-/* Align header and page content */
-.container,
-.header-inner {
-  width: min(885px, calc(100% - 3rem));
-  margin-left: auto;
-  margin-right: auto;
-  box-sizing: border-box;
-}
+
 
 .pilot-disclaimer {
   margin-top: 2.5rem;
@@ -307,4 +300,27 @@ h1 {
 
 .pilot-disclaimer strong {
   font-weight: 800;
+}
+
+/* Consistent alignment of header and page content */
+:root {
+  --content-width: 790px;
+  --page-gutter: 2rem;
+}
+
+.container,
+.site-header .header-inner {
+  width: min(var(--content-width), calc(100% - 2 * var(--page-gutter)));
+  max-width: var(--content-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+  box-sizing: border-box;
+}
+
+.site-header .header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
